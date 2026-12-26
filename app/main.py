@@ -2,6 +2,7 @@
 import logging
 from pathlib import Path
 
+from fastapi.staticfiles import StaticFiles
 from dotenv import load_dotenv
 from fastapi import FastAPI
 from fastapi.responses import FileResponse
@@ -17,6 +18,7 @@ INDEX_PAGE = Path(__file__).parent / "static" / "index.html"
 app = FastAPI(title="Margaret: care communication practice", version="1.0.0")
 register_exception_handlers(app)
 app.include_router(margaret.router)
+app.mount("/static", StaticFiles(directory=INDEX_PAGE.parent), name="static")
 
 
 @app.get("/health")
