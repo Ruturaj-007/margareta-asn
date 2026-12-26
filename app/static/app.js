@@ -14,6 +14,7 @@ function showTrust(value) {
   trust = value;
   trustPoints.push(value);
   $("fill").style.width = value * 10 + "%";
+  $("fill").style.background = value <= 3 ? "#e5383b" : value <= 6 ? "#f08c00" : "#2f9e5b";
   const [mood, file] = value <= 3 ? ["Feeling anxious", "worried"]
     : value <= 6 ? ["A little unsure", "demo"] : ["Feeling safe", "relaxed"];
   $("mood").textContent = `${mood} (${value} out of 10)`;
