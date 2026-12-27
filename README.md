@@ -10,6 +10,8 @@ This is a training simulation, not clinical advice. No real student or resident 
 
 ![Feedback screen](app/static/feedback.png)
 
+![System Design Architecture](app/static/Margaret%20Voice%20Care%20Training%20Flowchart.png)
+
 ## Features
 
 - Voice input and voice reply
