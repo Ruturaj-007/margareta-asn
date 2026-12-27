@@ -4,11 +4,15 @@ A voice prototype where a care student practises helping Margaret, a fictional 8
 
 This is a training simulation, not clinical advice. No real student or resident data is used.
 
-## Screenshots
+## Conversation Screen 
 
 ![Conversation screen](app/static/care_conversation_dashboard.png)
 
+## Feedback screen
+
 ![Feedback screen](app/static/feedback.png)
+
+## System Design Architecture
 
 ![System Design Architecture](app/static/Margaret%20Voice%20Care%20Training%20Flowchart.png)
 
